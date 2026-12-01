@@ -2,27 +2,27 @@
 class Sysmantic < Formula
   desc "SysML v2 semantic IDE: a SysML v2 and KerML model server and command-line tool"
   homepage "https://www.modelware.io"
-  version "0.4.0"
+  version "0.5.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/modelware/sysmantic/releases/download/v0.4.0/sysmantic-aarch64-apple-darwin.tar.gz"
-      sha256 "36f845dacc6b354f74188f7d77422d085c161dc387b62696e0d2aadd24694c04"
+      url "https://github.com/modelware/sysmantic/releases/download/v0.5.0/sysmantic-aarch64-apple-darwin.tar.gz"
+      sha256 "2eeca7bfc935b41defde7c4e918454b00d3bd78c5615b6a3beb1a3aba6715b0b"
     end
     on_intel do
-      url "https://github.com/modelware/sysmantic/releases/download/v0.4.0/sysmantic-x86_64-apple-darwin.tar.gz"
-      sha256 "644beee1471afaf1520b262f683a3c72a31c4b36f342b356ea4ef63382483a7a"
+      url "https://github.com/modelware/sysmantic/releases/download/v0.5.0/sysmantic-x86_64-apple-darwin.tar.gz"
+      sha256 "36d9185a43c19f18496839fbbc35aa98cdaeccb39569105c1926c202ff0c98e3"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/modelware/sysmantic/releases/download/v0.4.0/sysmantic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "41e99fdcbc7beb96ba7d7c1fb6398547ad07da37cea2df7d582a85ece2ffefb6"
+      url "https://github.com/modelware/sysmantic/releases/download/v0.5.0/sysmantic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8adc578419ad91cdcd39833897d059b40a8a0d2999269d30a19431a66fa5396b"
     end
     on_intel do
-      url "https://github.com/modelware/sysmantic/releases/download/v0.4.0/sysmantic-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0f22844d958b9e7e466fa5e6133b26d88466b21122e24c30158e1bcbf23cf6c6"
+      url "https://github.com/modelware/sysmantic/releases/download/v0.5.0/sysmantic-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bbcc4cdbde56d4949eadc052a36849ab82ba22816af70436742ead9399938685"
     end
   end
 
